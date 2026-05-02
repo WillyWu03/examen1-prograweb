@@ -1,0 +1,52 @@
+.logo{
+    width: 40px;
+    height: 5vh;
+    display: flex;
+}
+header{
+    background-color: #00439c;
+    font-family: Arial, sans-serif;
+    text-align: left;
+    display: flex;
+    color: white;
+}
+.contenedorMain img{
+    margin: 0;
+    padding: 0;
+    background-image: url(banner_principal.jpeg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    padding-left: 0;
+    display: inline-block; 
+
+}
+.mini .black .re .vuelve .texto .caja{
+    color: white;
+    font-family: Arial, sans-serif;
+    
+}
+.black{
+    font-weight: 100;
+}
+.caja{
+    border-radius: 24px;
+    color: white;
+    background-color: rgb(8, 94, 206);
+    size: 10px;
+}
+.contImagenes{
+    display: flex;
+    width: 100px;
+}
+.contImagenes img{
+    width: 100px;
+    align-items: center;
+    position: calc(100% - 40px);
+}
+.mas{
+    background-color: white;
+    border-radius: 24px;
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
